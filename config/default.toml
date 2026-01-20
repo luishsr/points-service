@@ -1,0 +1,14 @@
+[server]
+host = "127.0.0.1"
+port = 3000
+
+[database]
+url = "postgres://postgres:postgres@localhost:5432/points_service"
+max_connections = 5
+
+[points]
+purchase = 100
+referral = 250
+review = 50
+signup = 10
+login = 1
